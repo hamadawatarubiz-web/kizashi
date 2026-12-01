@@ -1,0 +1,6 @@
+{
+  "name": "KIZASHI — 日本市場向けスタートアップ発掘・投資インテリジェンス",
+  "description": "日本国内のVC・CVC・エンジェル投資家向けに、公開された投資家・起業家の行動シグナルから資金調達前のスタートアップを早期発掘する投資インテリジェンスSaaS。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
